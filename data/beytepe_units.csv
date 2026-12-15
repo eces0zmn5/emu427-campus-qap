@@ -1,0 +1,24 @@
+﻿site_no,unit,current_stop,x_m,y_m,walk_to_nearest_stop_m
+1,Kütüphane,1,67,288,91
+2,Yemekhane,1,-18,288,48
+3,Stadyum,1,-90,392,135
+4,Parlar Yurdu,1,-117,198,206
+5,Edebiyat Fakültesi,1,279,495,393
+6,Yıldız Amfi,1,193,194,279
+7,Biyoloji,1,153,376,194
+8,Matematik,1,315,230,394
+9,İstatistik,1,270,144,367
+10,Beytepe Hastanesi,2,22,-13,31
+11,BAM (Beytepe AVM),2,135,-18,163
+12,Atatepe Yurdu,2,-135,-63,179
+13,Marketler,2,95,-47,127
+14,Yeşil Vadi,2,549,-153,684
+15,Kimya Mühendisliği,2,324,-148,427
+16,Mehmet Akif Ersoy Salonu,2,153,36,189
+17,Yabancı Diller,3,153,-275,187
+18,İnşaat Mühendisliği,3,-63,-81,123
+19,Makine Mühendisliği,3,63,-459,199
+20,Hukuk Fakültesi,3,-117,-360,155
+,Durak 1,,0,324,
+,Durak 2,,0,0,
+,Durak 3,,0,-306,
