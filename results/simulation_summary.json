@@ -1,0 +1,56 @@
+{
+ "replications": 30,
+ "trips_between_units_per_day": 45352.7,
+ "bus_trips_per_day": 32274.866666666665,
+ "max_rel_ci_halfwidth_pairs_over_200": 0.032954880739326224,
+ "unit_totals": {
+  "Kütüphane": 8480.833333333332,
+  "Yemekhane": 16009.833333333334,
+  "Stadyum": 2018.2666666666667,
+  "Parlar Yurdu": 3853.2666666666664,
+  "Edebiyat Fakültesi": 6644.333333333333,
+  "Yıldız Amfi": 7530.966666666666,
+  "Biyoloji": 1946.2,
+  "Matematik": 2102.1,
+  "İstatistik": 1918.8,
+  "Beytepe Hastanesi": 748.4333333333334,
+  "BAM (Beytepe AVM)": 6021.266666666666,
+  "Atatepe Yurdu": 3871.8666666666663,
+  "Marketler": 6336.333333333333,
+  "Yeşil Vadi": 5088.733333333334,
+  "Kimya Mühendisliği": 2352.966666666667,
+  "Mehmet Akif Ersoy Salonu": 771.3,
+  "Yabancı Diller": 5107.333333333333,
+  "İnşaat Mühendisliği": 2917.4999999999995,
+  "Makine Mühendisliği": 2953.366666666667,
+  "Hukuk Fakültesi": 4031.7000000000003
+ },
+ "top_pairs": [
+  [
+   "Yemekhane",
+   "Edebiyat Fakültesi",
+   2472.8
+  ],
+  [
+   "Yemekhane",
+   "Yıldız Amfi",
+   2268.0
+  ],
+  [
+   "Yemekhane",
+   "Yabancı Diller",
+   1899.0
+  ],
+  [
+   "Kütüphane",
+   "Yemekhane",
+   1781.4333333333334
+  ],
+  [
+   "Yemekhane",
+   "Hukuk Fakültesi",
+   1577.6
+  ]
+ ],
+ "max_walk_to_stop_m": 683.9052565962628
+}

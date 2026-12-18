@@ -1,0 +1,60 @@
+{
+ "delta_checks": "200 + 200 random swaps: exact match",
+ "enumeration_n9": [
+  {
+   "instance": "rand9-seed100",
+   "optimum": 166214.0,
+   "rots": 166214.0,
+   "enumeration_s": 1.1
+  },
+  {
+   "instance": "rand9-seed101",
+   "optimum": 110280.0,
+   "rots": 110280.0,
+   "enumeration_s": 1.2
+  },
+  {
+   "instance": "rand9-seed102",
+   "optimum": 152966.0,
+   "rots": 152966.0,
+   "enumeration_s": 1.2
+  }
+ ],
+ "toy_example": {
+  "steps": [
+   [
+    "start",
+    [
+     "Library",
+     "Cafeteria",
+     "Dormitory",
+     "Lecture Hall"
+    ],
+    36.0
+   ],
+   [
+    "Cafeteria <-> Lecture Hall",
+    [
+     "Library",
+     "Lecture Hall",
+     "Dormitory",
+     "Cafeteria"
+    ],
+    30.0
+   ],
+   [
+    "Cafeteria <-> Dormitory",
+    [
+     "Library",
+     "Lecture Hall",
+     "Cafeteria",
+     "Dormitory"
+    ],
+    29.0
+   ]
+  ],
+  "optimum_pair_sum": 29.0,
+  "worst_pair_sum": 41.0,
+  "rots_pair_sum": 29.0
+ }
+}
